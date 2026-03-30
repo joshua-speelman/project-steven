@@ -1,0 +1,11 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Rooms","order":5,"path":"folders/Rooms.yy",},
+    {"name":"Objects","order":4,"path":"folders/Objects.yy",},
+    {"name":"Base","order":1,"path":"folders/Objects/NPCs/Base.yy",},
+    {"name":"Friendly","order":2,"path":"folders/Objects/NPCs/Friendly.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"obj_npc_friendly","order":1,"path":"objects/obj_npc_friendly/obj_npc_friendly.yy",},
+  ],
+}
