@@ -1,11 +1,13 @@
 {
   "FolderOrderSettings":[
-    {"name":"Rooms","order":5,"path":"folders/Rooms.yy",},
-    {"name":"Objects","order":4,"path":"folders/Objects.yy",},
     {"name":"Base","order":1,"path":"folders/Objects/NPCs/Base.yy",},
     {"name":"Friendly","order":2,"path":"folders/Objects/NPCs/Friendly.yy",},
+    {"name":"Rooms","order":1,"path":"folders/Rooms.yy",},
   ],
   "ResourceOrderSettings":[
+    {"name":"obj_npc_friendly_mayor","order":1,"path":"objects/obj_npc_friendly_mayor/obj_npc_friendly_mayor.yy",},
     {"name":"obj_npc_friendly","order":1,"path":"objects/obj_npc_friendly/obj_npc_friendly.yy",},
+    {"name":"room_mayor_house","order":2,"path":"rooms/room_mayor_house/room_mayor_house.yy",},
+    {"name":"room_village","order":3,"path":"rooms/room_village/room_village.yy",},
   ],
 }
