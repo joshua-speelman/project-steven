@@ -1,5 +1,7 @@
 /// obj_npc_friendly_mayor
 
+event_inherited()
+
 npc_name = "Mayor";
 npc_id = "mayor";
 
