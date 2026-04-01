@@ -2,7 +2,7 @@
 
 event_inherited();
 
-npc_name = "peasant";
+npc_name = "Peasant";
 npc_id = "peasant";
 
 dialogue_id = "peasant_ambient";

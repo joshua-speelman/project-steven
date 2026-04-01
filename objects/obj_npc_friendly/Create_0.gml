@@ -7,7 +7,7 @@ interact_text = "";
 
 face_player_on_interact = true;
 
-can_move = false;
+
 move_speed = 0;
 move_direction = "down";
 
